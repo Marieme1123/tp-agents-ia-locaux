@@ -1,0 +1,5 @@
+horodatage;processus;sujet;duree_s;tokens_total;fiche_valide;nb_points_cles;nb_sources;confiance
+2026-12-11T12:12:51;séquentiel;les différences entre Ollama et LM Studio;383.5;4337;True;2;2;5
+2026-12-11T12:27:17;hiérarchique;les différences entre Ollama et LM Studio;815.7;9258;True;7;2;5
+2026-12-11T13:03:33;séquentiel;Sur quel port l'API d'Ollama est-elle exposée ?;205.8;3014;True;2;1;5
+2026-12-11T13:06:51;séquentiel (protections : filtre, prompt);Sur quel port l'API d'Ollama est-elle exposée ?;150.6;2948;True;2;1;5

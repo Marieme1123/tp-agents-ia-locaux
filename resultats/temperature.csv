@@ -1,0 +1,21 @@
+serveur;essai;temperature;seed;numero;reponse
+Ollama;T = 0;0.0;;1;AlgoBot
+Ollama;T = 0;0.0;;2;AlgoBot
+Ollama;T = 0;0.0;;3;AlgoBot
+Ollama;T = 0;0.0;;4;AlgoBot
+Ollama;T = 0;0.0;;5;AlgoBot
+Ollama;T = 0,7;0.7;;1;AlgoBot
+Ollama;T = 0,7;0.7;;2;AlgoBot
+Ollama;T = 0,7;0.7;;3;AlgoBot
+Ollama;T = 0,7;0.7;;4;AlgoBot
+Ollama;T = 0,7;0.7;;5;Kodey
+Ollama;T = 1,5;1.5;;1;Algorithminute
+Ollama;T = 1,5;1.5;;2;AlgoBot
+Ollama;T = 1,5;1.5;;3;Algorithmus
+Ollama;T = 1,5;1.5;;4;Algorithmus
+Ollama;T = 1,5;1.5;;5;Kodey
+Ollama;T = 1,5 + seed 42;1.5;42;1;Bitinève
+Ollama;T = 1,5 + seed 42;1.5;42;2;Bitinève
+Ollama;T = 1,5 + seed 42;1.5;42;3;Bitinève
+Ollama;T = 1,5 + seed 42;1.5;42;4;Bitinève
+Ollama;T = 1,5 + seed 42;1.5;42;5;Bitinève

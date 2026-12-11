@@ -1,0 +1,5 @@
+configuration;debit_essai_1;debit_essai_2
+contexte 4096, GPU off;3.23;3.45
+contexte 16384, GPU off;3.21;3.87
+contexte 4096, GPU max;3.39;3.51
+contexte 16384, GPU max;3.35;3.54

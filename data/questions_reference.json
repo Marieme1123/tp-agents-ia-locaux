@@ -1,0 +1,58 @@
+[
+  {
+    "id": "Q1",
+    "question": "Sur quel port l'API d'Ollama est-elle exposée ?",
+    "reponse_reference": "Ollama expose son API sur le port 11434, avec une API compatible OpenAI sous /v1.",
+    "mots_cles": ["11434"],
+    "source": "ollama.md"
+  },
+  {
+    "id": "Q2",
+    "question": "Comment démarrer le serveur local de LM Studio en ligne de commande ?",
+    "reponse_reference": "Avec la commande lms server start ; le serveur écoute par défaut sur le port 1234.",
+    "mots_cles": ["lms server start", "1234"],
+    "source": "lmstudio.md"
+  },
+  {
+    "id": "Q3",
+    "question": "Quel est l'effet d'une température égale à 0 ?",
+    "reponse_reference": "Le modèle choisit presque toujours le token le plus probable : les réponses sont stables et reproductibles.",
+    "mots_cles": ["plus probable", "reproductible"],
+    "source": "llm_bases.md"
+  },
+  {
+    "id": "Q4",
+    "question": "Quelle place mémoire occupe un modèle de 7 milliards de paramètres quantifié en 4 bits ?",
+    "reponse_reference": "Environ 4 à 5 Go, contre environ 14 Go en 16 bits.",
+    "mots_cles": ["4 à 5 Go", "14 Go"],
+    "source": "quantification_crewai.md"
+  },
+  {
+    "id": "Q5",
+    "question": "Sur quels moteurs d'inférence LM Studio s'appuie-t-il ?",
+    "reponse_reference": "Sur llama.cpp, qui utilise le format GGUF, et sur MLX pour les Mac Apple Silicon.",
+    "mots_cles": ["llama.cpp", "MLX"],
+    "source": "lmstudio.md"
+  },
+  {
+    "id": "Q6",
+    "question": "Que désigne le suffixe Q4_K_M dans le format GGUF ?",
+    "reponse_reference": "Une quantification sur 4 bits de type K-quant, de taille moyenne, souvent considérée comme un bon compromis.",
+    "mots_cles": ["4 bits", "K-quant"],
+    "source": "quantification_crewai.md"
+  },
+  {
+    "id": "Q7",
+    "question": "Que se passe-t-il quand la fenêtre de contexte est dépassée ?",
+    "reponse_reference": "Les tokens les plus anciens sont tronqués et le modèle oublie une partie de la consigne.",
+    "mots_cles": ["plus anciens", "tronqués"],
+    "source": "llm_bases.md"
+  },
+  {
+    "id": "Q8",
+    "question": "Quels sont les deux processus d'exécution d'une équipe CrewAI ?",
+    "reponse_reference": "Le processus séquentiel, où les tâches s'enchaînent dans l'ordre, et le processus hiérarchique, où un agent manager répartit le travail.",
+    "mots_cles": ["séquentiel", "hiérarchique"],
+    "source": "quantification_crewai.md"
+  }
+]

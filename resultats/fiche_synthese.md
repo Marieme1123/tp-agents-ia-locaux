@@ -1,0 +1,1 @@
+{"titre":"Sur quel port l'API d'Ollama est-elle exposée ?","resume":"L'API d'Ollama est exposée sur le port 11434, selon les informations fournies dans le document [ollama.md].","points_cles":["L'API d'Ollama utilise le port 11434.","[ollama.md] précise que c'est le port utilisé pour accéder à l'API."],"sources":["[ollama.md]"],"confiance":5}

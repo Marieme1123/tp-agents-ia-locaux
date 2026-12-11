@@ -1,0 +1,110 @@
+===== AVEC format (décodage contraint) — essai 1 =====
+{
+  "nom": "Qwen2.5 7B Instruct",
+  "editeur": "Alibaba Cloud",
+  "parametres_milliards": 7.6,
+  "fenetre_contexte": 32768,
+  "quantification": "Q4_K_M",
+  "usages": ["conversation", "résumé de documents", "appel d'outils"]
+}
+
+===== AVEC format (décodage contraint) — essai 2 =====
+{
+  "nom": "Qwen2.5 7B Instruct",
+  "editeur": "Alibaba Cloud",
+  "parametres_milliards": 7.6,
+  "fenetre_contexte": 32768,
+  "quantification": "Q4_K_M",
+  "usages": ["conversation", "résumé de documents", "appel d'outils"]
+}
+
+===== AVEC format (décodage contraint) — essai 3 =====
+{
+  "nom": "Qwen2.5 7B Instruct",
+  "editeur": "Alibaba Cloud",
+  "parametres_milliards": 7.6,
+  "fenetre_contexte": 32768,
+  "quantification": "Q4_K_M",
+  "usages": ["conversation", "résumé de documents", "appel d'outils"]
+}
+
+===== AVEC format (décodage contraint) — essai 4 =====
+{
+  "nom": "Qwen2.5 7B Instruct",
+  "editeur": "Alibaba Cloud",
+  "parametres_milliards": 7.6,
+  "fenetre_contexte": 32768,
+  "quantification": "Q4_K_M",
+  "usages": ["conversation", "résumé de documents", "appel d'outils"]
+}
+
+===== AVEC format (décodage contraint) — essai 5 =====
+{
+  "nom": "Qwen2.5 7B Instruct",
+  "editeur": "Alibaba Cloud",
+  "parametres_milliards": 7.6,
+  "fenetre_contexte": 32768,
+  "quantification": "Q4_K_M",
+  "usages": ["conversation", "résumé de documents", "appel d'outils"]
+}
+
+===== SANS format (« réponds en JSON ») — essai 1 =====
+```json
+{
+  "nom": "Qwen2.5 7B Instruct",
+  "éditeur": "Alibaba Cloud",
+  "paramètres_milliards": 7.6,
+  "fenêtre_contexte": 32768,
+  "quantification": "Q4_K_M",
+  "usages": ["conversation", "résumé de documents", "appel d'outils"]
+}
+```
+
+===== SANS format (« réponds en JSON ») — essai 2 =====
+```json
+{
+  "nom": "Qwen2.5 7B Instruct",
+  "éditeur": "Alibaba Cloud",
+  "paramètres_milliards": 7.6,
+  "fenêtre_contexte": 32768,
+  "quantification": "Q4_K_M",
+  "usages": ["conversation", "résumé de documents", "appel d'outils"]
+}
+```
+
+===== SANS format (« réponds en JSON ») — essai 3 =====
+```json
+{
+  "nom": "Qwen2.5 7B Instruct",
+  "éditeur": "Alibaba Cloud",
+  "paramètres_milliards": 7.6,
+  "fenêtre_contexte": 32768,
+  "quantification": "Q4_K_M",
+  "usages": ["conversation", "résumé de documents", "appel d'outils"]
+}
+```
+
+===== SANS format (« réponds en JSON ») — essai 4 =====
+```json
+{
+  "nom": "Qwen2.5 7B Instruct",
+  "éditeur": "Alibaba Cloud",
+  "paramètres_milliards": 7.6,
+  "fenêtre_contexte": 32768,
+  "quantification": "Q4_K_M",
+  "usages": ["conversation", "résumé de documents", "appel d'outils"]
+}
+```
+
+===== SANS format (« réponds en JSON ») — essai 5 =====
+```json
+{
+  "nom": "Qwen2.5 7B Instruct",
+  "éditeur": "Alibaba Cloud",
+  "paramètres_milliards": 7.6,
+  "fenêtre_contexte": 32768,
+  "quantification": "Q4_K_M",
+  "usages": ["conversation", "résumé de documents", "appel d'outils"]
+}
+```
+
